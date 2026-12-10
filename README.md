@@ -28,12 +28,13 @@ re-Linked replaces the browser's built-in bookmarks bar with a drag-and-drop Kan
 
 - **Columns** — high-level groups (Work, Personal, Dev Tools, Media…)
 - **Categories** — sub-groups inside columns (Frontend, Backend, News, Music…)
-- **Favorites** — compact cards with favicon, title, and click counter
+- **Favorites** — compact cards with favicon and title
 
 ### Drag & Drop
 
 - Reorder columns, categories, and favorites by dragging.
 - Responsive: horizontal snap-scroll on mobile, wheel-scroll on desktop.
+- Keyboard navigation: arrow keys (← → or ↑ ↓) step between columns, active right after page load.
 
 ### Import / Export
 
@@ -52,9 +53,9 @@ re-Linked replaces the browser's built-in bookmarks bar with a drag-and-drop Kan
 - Search, edit icons (upload from file), edit URLs and titles.
 - Cascade delete: removing a domain removes all associated links and favorites.
 
-### Click Counter
+### Context Menu
 
-- Each favorite tracks how many times you've opened it. Find out what you actually use.
+- Right-click a favorite to copy its link or save the domain icon to a file.
 
 ### Favicons
 

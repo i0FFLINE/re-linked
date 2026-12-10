@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Action — click</title><desc id="desc">A decisive pointer click with a pulse ring.</desc>
+  <style>
+    :root{color-scheme:light dark;--ink:#334155;--muted:#64748b;--soft:#cbd5e1}
+    @media(prefers-color-scheme:dark){:root{--ink:#e2e8f0;--muted:#94a3b8;--soft:#475569}}
+    :root[data-theme="light"]{--ink:#334155;--muted:#64748b;--soft:#cbd5e1}
+    :root[data-theme="dark"]{--ink:#e2e8f0;--muted:#94a3b8;--soft:#475569}
+    .main{stroke:var(--ink)}.secondary{stroke:var(--muted)}.soft{stroke:var(--soft)}
+  </style>
+  <circle class="soft" cx="66" cy="61" r="43" stroke-width="2.5" stroke-dasharray="3 7"/>
+  <path class="secondary" d="M66 8v10M66 104v10M13 61h10M109 61h10M28.5 23.5l7 7M96.5 91.5l7 7" stroke-width="3" stroke-linecap="round"/>
+  <path class="main" d="M43 32.5v49.2c0 3.2 4.1 4.6 6.1 2.1l10.2-12.4 8.5 19.1c1.2 2.7 4.4 3.8 7.1 2.6l3.2-1.4c2.7-1.2 3.8-4.4 2.6-7.1l-8.5-19.1 16.1-1.2c3.2-.2 4.4-4.3 1.8-6.2L48 29.1c-2.1-1.5-5 .1-5 3.4Z" stroke-width="4" stroke-linejoin="round"/>
+</svg>
